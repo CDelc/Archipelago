@@ -13,7 +13,6 @@ from . import LogicParser
 # TODO
 # --- BACKLOG ---
 # - All levels showing as complete in journal
-# - Hard logic
 # - Traps/Deathlink (Traplink?)
 # - Replace text on prologue complete screen
 # - Save data persistence
@@ -43,6 +42,7 @@ from . import LogicParser
 # - General overhaul of locked mechanic visuals
 # - Make debug features to turn on/off mechanics in a settings menu
 # - Golden amnesty
+# - Cursed mode - Every room/level unlocks are separate
 
 
 # --- NEXT RELEASE ---
@@ -64,8 +64,8 @@ from . import LogicParser
 
 game_name = Constants.game_name
 
-WORLD_VERSION = "1.3.1"
-MINIMUM_MOD_VERSION = "1.3.1"
+WORLD_VERSION = "1.3.3"
+MINIMUM_MOD_VERSION = "1.3.2"
 
 class CelesteModdedWebWorld(WebWorld):
     theme = "partyTime"

@@ -195,7 +195,7 @@ advanced_levels_sj : dict[LevelName, Level] = {
             "a-05": Room(6, [Transition("a-07", [[ItemName.DREAM_BLOCK]])]),
             "a-07": Room(7, [Transition("a-06")]),
             "a-06": Room(8, [], [Location(LocationType.LEVEL_CLEAR_MINI_HEART)]),
-            "Berry 1": Room(10, [Transition("transition")], [Location(LocationType.STRAWBERRY, 895)])
+            "Berry 1": Room(10, [Transition("transition")], [Location(LocationType.STRAWBERRY, 895, [[ItemName.SPRINGS]])])
         }, LevelCategory.ADVANCED, 77, LevelDifficulty.YELLOW
     ),
     LevelName.GOLDEN_DAWN:

@@ -82,8 +82,8 @@ beginner_levels_sj : dict[LevelName, Level] = {
         {
             "00- intro": Room(0, [Transition("01- Crusher")], [Location(LocationType.SILVER_BERRY, 581, [[ItemName.INTRO_CRUSHER, ItemName.DOUBLE_DASH_CRYSTALS, ItemName.TRAFFIC_BLOCKS, ItemName.SPRINGS, ItemName.GREEN_BUBBLES]])], start_room=True),
             "01- Crusher": Room(1, [Transition("02- Bait N' Switch", [[ItemName.INTRO_CRUSHER]])], trivial_access=True),
-            "02- Bait N' Switch": Room(2, [Transition("03- Uberjump", [[ItemName.DOUBLE_DASH_CRYSTALS, ItemName.TRAFFIC_BLOCKS]], access_hard=[[ItemName.TRAFFIC_BLOCKS]], access_insane=[[ItemName.DOUBLE_DASH_CRYSTALS], [ItemName.TRAFFIC_BLOCKS]]), Transition("02B- a strwawbewwy??", [[ItemName.DOUBLE_DASH_CRYSTALS, ItemName.TRAFFIC_BLOCKS]], access_hard=[[ItemName.DOUBLE_DASH_CRYSTALS], [ItemName.TRAFFIC_BLOCKS]])]),
-            "02B- a strwawbewwy??": Room(3, [], [Location(LocationType.STRAWBERRY, 682, [[ItemName.TRAFFIC_BLOCKS, ItemName.DOUBLE_DASH_CRYSTALS]], access_hard=[[ItemName.DOUBLE_DASH_CRYSTALS]], access_extreme=[[ItemName.TRAFFIC_BLOCKS], [ItemName.DOUBLE_DASH_CRYSTALS]])]),
+            "02- Bait N' Switch": Room(2, [Transition("03- Uberjump", [[ItemName.DOUBLE_DASH_CRYSTALS, ItemName.TRAFFIC_BLOCKS]], access_hard=[[ItemName.TRAFFIC_BLOCKS]], access_insane=[[ItemName.DOUBLE_DASH_CRYSTALS], [ItemName.TRAFFIC_BLOCKS]]), Transition("02B- a stwawbewwy??", [[ItemName.DOUBLE_DASH_CRYSTALS, ItemName.TRAFFIC_BLOCKS]], access_hard=[[ItemName.DOUBLE_DASH_CRYSTALS], [ItemName.TRAFFIC_BLOCKS]])]),
+            "02B- a stwawbewwy??": Room(3, [], [Location(LocationType.STRAWBERRY, 682, [[ItemName.TRAFFIC_BLOCKS, ItemName.DOUBLE_DASH_CRYSTALS]], access_hard=[[ItemName.DOUBLE_DASH_CRYSTALS]], access_extreme=[[ItemName.TRAFFIC_BLOCKS], [ItemName.DOUBLE_DASH_CRYSTALS]])]),
             "03- Uberjump": Room(4, [Transition("04- Head Trauma", [[ItemName.DOUBLE_DASH_CRYSTALS]], access_extreme=[[]])]),
             "04- Head Trauma": Room(5, [Transition("05- Boing", [[ItemName.TRAFFIC_BLOCKS]], access_hard=[[]])], [Location(LocationType.STRAWBERRY, 717)]),
             "05- Boing": Room(6, [Transition("06- Bubbles", [[ItemName.SPRINGS, ItemName.TRAFFIC_BLOCKS, ItemName.DOUBLE_DASH_CRYSTALS]], access_insane=[[ItemName.TRAFFIC_BLOCKS, ItemName.SPRINGS]], access_extreme=[[ItemName.TRAFFIC_BLOCKS, ItemName.SPRINGS], [ItemName.TRAFFIC_BLOCKS, ItemName.DOUBLE_DASH_CRYSTALS]])]),
@@ -441,7 +441,7 @@ beginner_levels_sj : dict[LevelName, Level] = {
             "03 - Labyrinth": Room(3, [Transition("04 - Widdershins", [[ItemName.PUZZLE_KEVIN]], access_hard=[[]]), Transition("03a - Portcullis", [[ItemName.PUZZLE_KEVIN]])]),
             "03a - Portcullis": Room(4, [Transition("03 - Labyrinth")], [Location(LocationType.STRAWBERRY, 989, [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[]])]),
             "04 - Widdershins": Room(5, [Transition("05 - Symmetry", [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[]]), Transition("04a - Correlation", [[ItemName.PUZZLE_KEVIN]])]),
-            "04a - Correlation": Room(6, [Transition("04 - Widdershins"), Transition("04b - Alcove", [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[ItemName.PUZZLE_KEVIN]])], [Location(LocationType.STRAWBERRY, 10, [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[]])]),
+            "04a - Correlation": Room(6, [Transition("04 - Widdershins"), Transition("04b - Alcove ", [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[ItemName.PUZZLE_KEVIN]])], [Location(LocationType.STRAWBERRY, 10, [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[]])]),
             "05 - Symmetry": Room(7, [Transition("06 - Socket", [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[]]), Transition("06a - Shackle", [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[]])]),
             "06a - Shackle": Room(8, [Transition("06 - Socket")], [Location(LocationType.STRAWBERRY, 821, [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]], access_hard=[[]])]),
             "06 - Socket": Room(9, [Transition("07 - Ferry", [[ItemName.PUZZLE_KEVIN]])]),
@@ -451,7 +451,7 @@ beginner_levels_sj : dict[LevelName, Level] = {
             "09 - Perpendicular": Room(13, [Transition("10 - Downfall", [[ItemName.TOUCH_SWITCH, ItemName.PUZZLE_KEVIN]])]),
             "10 - Downfall": Room(14, [Transition("secret")], [Location(LocationType.LEVEL_CLEAR_MINI_HEART)]),
             "secret": Room(15, [Transition("10 - Downfall")], easter_egg=True),
-            "04b - Alcove": Room(17, [Transition("04a - Correlation")], [Location(LocationType.STRAWBERRY, 330, [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]])])
+            "04b - Alcove ": Room(17, [Transition("04a - Correlation")], [Location(LocationType.STRAWBERRY, 330, [[ItemName.PUZZLE_KEVIN, ItemName.TOUCH_SWITCH]])])
         }, LevelCategory.BEGINNER, 45, LevelDifficulty.RED, puzzle=True
     ),
     LevelName.ROSE_GARDEN:
