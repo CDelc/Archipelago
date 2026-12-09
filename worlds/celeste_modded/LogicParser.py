@@ -149,7 +149,7 @@ def calculate_maximum_possible_berries(world: "CelesteModdedWorld"):
 # Regions must be built before this is run
 def calculate_start_items(world: "CelesteModdedWorld"):
     state = CollectionState(world.multiworld)
-    state.sweep_for_advancements()
+    state.sweep_for_advancements(world.get_locations())
     items_accessible = {
         loc for loc in world.multiworld.get_locations(world.player) 
         if loc.can_reach(state)
