@@ -135,7 +135,7 @@ advanced_levels_sj : dict[LevelName, Level] = {
     LevelName.STARRY_RUINS:
     Level(
         {
-            "1": Room(0, [Transition("2", [[ItemName.BLUE_PORTAL]])], [Location(LocationType.SILVER_BERRY, 1643)], start_room=True),
+            "1": Room(0, [Transition("2", [[ItemName.BLUE_PORTAL]])], [Location(LocationType.SILVER_BERRY, 1643, [[ItemName.BLUE_PORTAL, ItemName.GREEN_PORTAL, ItemName.RED_PORTAL, ItemName.DASH_CRYSTALS, ItemName.RED_LINKED_TRAFFIC_BLOCK, ItemName.YELLOW_PORTAL, ItemName.PURPLE_PORTAL]])], start_room=True),
             "2": Room(1, [Transition("3")]),
             "3": Room(2, [Transition("4", [[ItemName.GREEN_PORTAL, ItemName.RED_PORTAL]])]),
             "4": Room(3, [Transition("5", [[ItemName.DASH_CRYSTALS]], access_hard=[[]])]),
@@ -448,7 +448,7 @@ advanced_levels_sj : dict[LevelName, Level] = {
     LevelName.RAINDROPS_ON_ROSES:
     Level(
         {
-            "1": Room(0, [Transition("2"), Transition("1B")], [Location(LocationType.SILVER_BERRY, 1922)], start_room=True),
+            "1": Room(0, [Transition("2"), Transition("1B")], [Location(LocationType.SILVER_BERRY, 1922, [[ItemName.DASH_CRYSTALS, getKeyDoorName(LevelName.RAINDROPS_ON_ROSES, "2", 1818), ItemName.TOUCH_SWITCH, getKeyDoorName(LevelName.RAINDROPS_ON_ROSES, "7", 2971), getKeyDoorName(LevelName.RAINDROPS_ON_ROSES, "7", 3342), getKeyDoorName(LevelName.RAINDROPS_ON_ROSES, "7", 3352)]])], start_room=True),
             "1B": Room(1, [Transition("1")], [Location(LocationType.STRAWBERRY, 264, [[getKeyDoorName(LevelName.RAINDROPS_ON_ROSES, "1B", 261), ItemName.TOUCH_SWITCH]]), Location(LocationType.KEY, 265, [[getKeyDoorName(LevelName.RAINDROPS_ON_ROSES, "1B", 261)]])], key_door_ids=[261], trivial_access=True),
             "2": Room(2, [Transition("3", [[ItemName.DASH_CRYSTALS, getKeyDoorName(LevelName.RAINDROPS_ON_ROSES, "2", 1818)]], access_hard=[[getKeyDoorName(LevelName.RAINDROPS_ON_ROSES, "2", 1818)]]), Transition("2B", [[ItemName.DASH_CRYSTALS]], access_hard=[[]])], [Location(LocationType.KEY, 1986, [[ItemName.DASH_CRYSTALS]], access_hard=[[]])], key_door_ids=[1818], trivial_access=True),
             "2B": Room(3, [Transition("2")]),
