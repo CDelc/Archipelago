@@ -69,7 +69,7 @@ from . import LogicParser
 
 game_name = Constants.game_name
 
-WORLD_VERSION = "1.3.3"
+WORLD_VERSION = "1.3.4"
 MINIMUM_MOD_VERSION = "1.3.2"
 
 class CelesteModdedWebWorld(WebWorld):
