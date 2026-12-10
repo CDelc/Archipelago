@@ -71,19 +71,19 @@ gm_levels_sj : dict[LevelName, Level] = {
     Level(
         {
             "0": Room(0, [Transition("1", [[getKeyDoorName(LevelName.CYCLE_MADNESS_B_SIDE, "0", 1549)]])], [Location(LocationType.KEY, 1558)], start_room=True, key_door_ids=[1549]),
-            "1": Room(1, [Transition("2", [[ItemName.INFINITE_DASH_FIELD]])], [Location(LocationType.SILVER_BERRY, 2350, [[ItemName.MOVING_PLATFORM, ItemName.BLUE_CASSETTE, ItemName.PINK_CASSETTE, ItemName.INFINITE_DASH_FIELD, getKeyDoorName(LevelName.CYCLE_MADNESS_B_SIDE, "2", 5812)]])]),
+            "1": Room(1, [Transition("2", [[ItemName.INFINITE_DASH_FIELD]], access_insane=[[]])], [Location(LocationType.SILVER_BERRY, 2350, [[ItemName.MOVING_PLATFORM, ItemName.BLUE_CASSETTE, ItemName.PINK_CASSETTE, ItemName.INFINITE_DASH_FIELD, getKeyDoorName(LevelName.CYCLE_MADNESS_B_SIDE, "2", 5812)]])]),
             "2": Room(2, [Transition("68a", [[getKeyDoorName(LevelName.CYCLE_MADNESS_B_SIDE, "2", 5812)]]), Transition("5"), Transition("3"), Transition("7")], [Location(LocationType.KEY, 5822, [[ItemName.DASH_CRYSTALS, ItemName.SPRINGS, ItemName.MOVING_PLATFORM, ItemName.SINKING_PLATFORM, ItemName.CRUMBLING_PLATFORM]])], key_door_ids=[5812]),
-            "5": Room(3, [Transition("6", [[ItemName.MOVING_PLATFORM]])], [Location(LocationType.STRAWBERRY, 854, [[ItemName.MOVING_PLATFORM, ItemName.CRUMBLING_PLATFORM, ItemName.SPRINGS]])]),
-            "3": Room(4, [Transition("4", [[ItemName.DASH_CRYSTALS, ItemName.SPRINGS]])], [Location(LocationType.STRAWBERRY, 852, [[ItemName.DASH_CRYSTALS, ItemName.SPRINGS, ItemName.MOVING_PLATFORM]])]),
-            "7": Room(5, [Transition("8", [[ItemName.SINKING_PLATFORM, ItemName.MOVING_PLATFORM, ItemName.SPRINGS]])], [Location(LocationType.STRAWBERRY, 853, [[ItemName.SINKING_PLATFORM, ItemName.MOVING_PLATFORM, ItemName.SPRINGS]])]),
+            "5": Room(3, [Transition("6", [[ItemName.MOVING_PLATFORM]])], [Location(LocationType.STRAWBERRY, 854, [[ItemName.MOVING_PLATFORM, ItemName.CRUMBLING_PLATFORM, ItemName.SPRINGS, ItemName.INFINITE_DASH_FIELD]])]),
+            "3": Room(4, [Transition("4", [[ItemName.DASH_CRYSTALS, ItemName.SPRINGS]])], [Location(LocationType.STRAWBERRY, 852, [[ItemName.DASH_CRYSTALS, ItemName.SPRINGS, ItemName.MOVING_PLATFORM, ItemName.INFINITE_DASH_FIELD]])]),
+            "7": Room(5, [Transition("8", [[ItemName.SINKING_PLATFORM, ItemName.MOVING_PLATFORM, ItemName.SPRINGS]])], [Location(LocationType.STRAWBERRY, 853, [[ItemName.SINKING_PLATFORM, ItemName.MOVING_PLATFORM, ItemName.SPRINGS, ItemName.INFINITE_DASH_FIELD]])]),
             "68a": Room(6, [Transition("9")]),
             "68a-left": Room(100, [Transition("2")], is_subregion_of="68a"),
             "68a-right": Room(101, [Transition("2")], is_subregion_of="68a"),
-            "9": Room(7, [Transition("10", [[ItemName.MOVING_PLATFORM]])]),
+            "9": Room(7, [Transition("10", [[ItemName.MOVING_PLATFORM, ItemName.INFINITE_DASH_FIELD]])]),
             "10": Room(8, [], [Location(LocationType.LEVEL_CLEAR_MINI_HEART, access_rule=[[ItemName.BLUE_CASSETTE, ItemName.PINK_CASSETTE]])]),
-            "6": Room(10, [Transition("68a-left", [[ItemName.CRUMBLING_PLATFORM, ItemName.SPRINGS]])]),
-            "4": Room(11, [Transition("4a", [[ItemName.MOVING_PLATFORM]])]),
-            "8": Room(12, [Transition("68a-right")]),
+            "6": Room(10, [Transition("68a-left", [[ItemName.CRUMBLING_PLATFORM, ItemName.SPRINGS, ItemName.INFINITE_DASH_FIELD]])]),
+            "4": Room(11, [Transition("4a", [[ItemName.MOVING_PLATFORM, ItemName.INFINITE_DASH_FIELD]])]),
+            "8": Room(12, [Transition("68a-right", [[ItemName.INFINITE_DASH_FIELD]])]),
             "4a": Room(13, [Transition("2")])
         }, LevelCategory.GRANDMASTER, 127, LevelDifficulty.YELLOW
     ),

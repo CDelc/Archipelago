@@ -43,28 +43,33 @@ from . import LogicParser
 # - Make debug features to turn on/off mechanics in a settings menu
 # - Golden amnesty
 # - Cursed mode - Every room/level unlocks are separate
-
+# - Generic mini-heart items/extre mini-hearts in item pool
+# - Look into perma-enabling crumbling platforms that only appear as respawn platforms
 
 # --- NEXT RELEASE ---
 
+
 # --- CURRENT RELEASE ---
 # - Pause menu brings up room text
-# - Make item names consistent (Normal vs Vanilla vs Regular, etc)
-# - Include Shattersong secret ending in rando
 # - Review item consolidation naming - especially core switches
 # - Give level unlock items their own text color
 # - Figure out a way to remove subroom names from item names
-# - One of the mirror temple doors needs name mapping
 # - Check key visuals after being collected
+# - Review lost woods difficulty (winter key is the only one that requires anything)
+# - Get the room to the right of start to work in the lab (tracker not showing it as possible)
+# - Belated valentines day intro room with no hearts possible
+# - Remove trivial room checks from prologue
+# - Pull back on 1A/2A trivial rooms
+# - Madeline the bubble intro room respawn trigger skip in logic
 
 # --- INCOMING TASKS ---
-
-
+# I did an intermediate heartside goal, and lasers item didn't give me blue lasers for the in filtration checkpoint (and ut said the heart for heartside was in logic). Had to debug past it.
+# Also I had everything for temple of a thousand skies except for badeline orbs, but taking a red bubble up just lets you finish the level regardless, even when ut doesnt have the heart in logic.
 
 
 game_name = Constants.game_name
 
-WORLD_VERSION = "1.3.3"
+WORLD_VERSION = "1.3.4"
 MINIMUM_MOD_VERSION = "1.3.2"
 
 class CelesteModdedWebWorld(WebWorld):
